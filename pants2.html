@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pants2</title>
+    <link href="top_nav.css" rel="stylesheet"/>
+    <link href="footer.css" rel="stylesheet"/>
+    <link href="shirt1.css" rel="stylesheet" />
+    <script src="changePreview.js" type="text/javascript" defer></script>
+    <script src="clickShow.js" type="text/javascript" defer></script>
+    <script src="cart.js" type="text/javascript" defer></script>
+    <script src="logout.js" type="text/javascript"></script>
+
+</head>
+<body onload="showLogout()">
+    <header>
+        <div class="logo"><h1><a href="home_page.html">SPORTSAGA<img src="logo.gif"></a></h1></div>
+
+        <div class="mid_nav">
+            <a href="home_page.html#bottom_section">Products <img src="arrow_down_icon.png"/></a>
+            <div class="product_list">
+                <a href="shirt.html">Shirts</a>
+                <a href="pants.html">Pants</a>
+                <a href="shoes.html">Shoes</a>
+            </div>
+        </div>
+        
+        <nav class="right_nav">
+            <a href="about_us.html">About Us</a>
+            <a href="cart.html">Cart</a>
+            <a href="login.html">Login</a>
+            <a href="profile.html">Profile <img src="profile.png" width="18px" height="18px"/></a>
+        </nav>
+    </header>
+
+
+
+
+
+
+
+    <section>
+        <div class="top_section">
+            <div class="preview">
+                <img src="pants_picture/pants2-1.png" id="image_preview"/>
+                <div class="shirts_preview">
+                    <img src="pants_picture/pants2-1.png" onclick="previewPic('pants_picture/pants2-1.png')"/>
+                    <img src="pants_picture/pants2-2.png" onclick="previewPic('pants_picture/pants2-2.png')"/>
+                    <img src="pants_picture/pants2-3.png" onclick="previewPic('pants_picture/pants2-3.png')"/>
+                    <img src="pants_picture/pants2-4.png" onclick="previewPic('pants_picture/pants2-4.png')"/>
+                    <img src="pants_picture/pants2-5.png" onclick="previewPic('pants_picture/pants2-5.png')"/>
+                    <img src="pants_picture/pants2-6.png" onclick="previewPic('pants_picture/pants2-6.png')"/>
+                    <img src="pants_picture/pants2-7.png" onclick="previewPic('pants_picture/pants2-7.png')"/>
+                    <img src="pants_picture/pants2-8.png" onclick="previewPic('pants_picture/pants2-8.png')"/>
+                </div>
+
+            </div>
+
+            <div class="details">
+                <h1 class="name" id="name5">Decathlon Running Pants Men (Lightweight, Good Absorption) - Kiprun</h1>
+                <h2 class="price" id="price5">RM 79.00</h2>
+
+
+                
+                <form>
+                    <h3>Size</h3>
+                    <div class="chooseSize" id="chooseSize5">
+                        <label for="size5-S">S</label>
+                        <input type="radio" name="size5" id="size5-S" value="S" checked="checked"/>
+                        <label for="size5-M">M</label>
+                        <input type="radio" name="size5" id="size5-M" value="M"/>
+                        <label for="size5-L">L</label>
+                        <input type="radio" name="size5" id="size5-L" value="L"/>
+                        <label for="size5-XL">XL</label>
+                        <input type="radio" name="size5" id="size5-XL" value="XL"/>
+                    </div>
+
+                    <h3>Quantity</h3>
+                    <div class="chooseQuantity">
+                        <input type="number" min="1" step="1" value="1" name="quantity5" id="quantity5"/>
+                    </div>
+
+                    <button type="button" onclick="addCart5()">Add To Cart</button>
+                    
+
+                </form>
+            </div>
+        </div>
+
+
+
+        <div class="mid_section">
+            <div class="description">
+                <h2>DESCRIPTION</h2>
+                <div class="subtopic">
+                    <h3 onclick="clickShow('content2','arrow2')">USER BENEFITS<img id="arrow2" src="arrow_down_icon.png" /></h3>
+                    <div id="content2">
+                        <h4>Moisture management</h4>
+                        <p>Fabric absorbs, diffuses, and dries quickly.</p>
+                        </br>
+                        <h4>Easy dressing</h4>
+                        <p>Use the zips to take off the trousers without removing your shoes.</p>
+                        </br>
+                        <h4>Thermal insulation</h4>
+                        <p>Temperatures below 15Â°C.</p>
+                        </br>
+                        <h4>Lightweight</h4>
+                        <p>200 g in size L.</p>
+                        </br>
+                        <h4>Perspiration wicking</h4>
+                        <p>These trousers are designed for good perspiration wicking. They also have large mesh areas behind the knees. With an elastic waistband for more comfort. These trousers are so lightweight they will not cling to your skin when you perspire.</p>
+                        </br>
+                        <h4>Easy fitting / removal</h4>
+                        <p>These trousers have a zip at the ankles so you can get them on and take them off without removing your shoes.</p>
+                        </br>
+                        <h4>Easy storage</h4>
+                        <p>These trousers have 2 pockets with a zip fastening for a phone, keys, gloves or other items.</p>
+                        </br>
+                        <p>A score to compare the environmental impact of products</br>
+                        The environmental impact of the product is calculated over its entire life cycle using a range of indicators. An overall score from A to E is given to help you easily identify the more eco-friendly products by comparing products of that same type (T-shirts, trousers, backpacks, etc.)</br>
+                        Decathlon is committed to displaying the environmental information of its products.</br>
+                        For more information visit: http://sustainability.decathlon.com/
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="specification">
+                <h2>Product specification</h2>
+                <table>
+                    <tr>
+                        <td class="characteristics">Style</td>
+                        <td>Sporty / Casual</td>
+                    </tr>
+                    <tr>
+                        <td class="characteristics">Brand</td>
+                        <td>Decathlon</td>
+                    </tr>
+                    <tr>
+                        <td class="characteristics">Waist Height</td>
+                        <td>Mid Waist</td>
+                    </tr>
+                    <tr>
+                        <td class="characteristics">Gender</td>
+                        <td>Male</td>
+                    </tr>
+                    <tr>
+                        <td class="characteristics">Compression Wear</td>
+                        <td>No</td>
+                    </tr>
+                    <tr>
+                        <td class="characteristics">Ship From</td>
+                        <td>Petaling Jaya, 40000 Selangor</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="bottom_section">
+            <h2>Others</h2>
+            <div class="others">
+                <a class="other1" href="pants1.html">
+                    <img src="pants_picture/pants1-1.png">
+                    <p>Victor Training/Casual Badminton Shorts Pants</p>
+                </a>
+                <a class="other2" href="pants3.html">
+                    <img src="pants_picture/pants3-1.png">
+                    <p>T7 Straight Women's Pants</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <footer>
+        <div class="top_footer">
+            <div class="nation">
+                <img src="malaysia_flag.png"/>
+                <div class="container_malaysia">
+                   <p class="malaysia">Malaysia | EN</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mid_footer">
+            <ul class="basketball_list">
+                <li>CUSTOMER SERVICE</li>  
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="privacy_policy.html">Privacy Policy</a></li>
+                <li><a href="T_C.html">Terms & Conditions</a></li>
+                <li><a href="contact_us.html">Contact Us</a></li>
+            </ul>
+
+            <table class="table">
+                <tr>
+                    <td>Address</td>
+                    <td>:</td>
+                    <td>
+                        <i>Lot 5.103.00 - 5.105.00 & P5.101.00,</br>
+                        Pavilion Kuala Lumpur,</br>
+                        No. 166, Jalan Bukit Bintang</br>
+                        55100</i>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Mail</td>
+                    <td>:</td>
+                    <td><a href="mailto:abc123@gmail.com"><i>abc123@gmail.com</i></a></td>
+                </tr>
+                <tr>
+                    <td>Telephone</td>
+                    <td>:</td>
+                    <td><a href="tel:+60123456789">(+60) 12-3456789</a></td>
+                </tr>
+            </table>
+
+            <a style="overflow: hidden;" href="https://www.google.com/maps/place/Pavilion+Kuala+Lumpur/@3.1488558,101.7110606,17z/data=!3m2!4b1!5s0x31cc362c627d7f09:0xf28ee07c85efb9c0!4m5!3m4!1s0x31cc362c8935509b:0xed966c50b0a79fb4!8m2!3d3.1488558!4d101.7132547" target="_blank"><img class="location" src="location.png"/></a>
+        </div>
+
+        <div class="bottom_footer">
+            <div class="copyright">Copyright &copy; 2022 Sportsaga All rights reserved</div>
+            <div class="payment_method">
+                <div class="payment_notify">
+                    <p>We accept the following payment methods:</p>
+                </div>
+                <div class="payment_logo">
+                    <img src="payment_methods.png"/>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

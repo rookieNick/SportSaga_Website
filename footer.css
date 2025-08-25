@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200&display=swap');
+
+/*TOP FOOTER*/
+footer {
+    background: black;
+    color: ivory;
+    padding: 2% 0;
+}
+
+.top_footer {
+    width: 100%;
+    padding: 0 0 3% 12%;
+}
+
+.nation {
+    display: flex;
+    align-items: center;
+}
+
+.nation img {
+    width: 80px;
+    height: 50px;
+    border-radius: 15px;
+}
+
+.container_malaysia {
+    padding-left: 16px;
+}
+
+.malaysia {
+    font-size: 20px;
+}
+
+/*MID FOOTER*/
+.mid_footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    margin: 0 calc(2% + 5vw);
+    padding-bottom: 2%;
+    border-bottom: 2px solid rgba(255, 255, 240, 0.5);
+    font-size: calc(12px + 0.5vw);
+}
+
+
+
+.basketball_list {
+    list-style-type: none;
+    font-family: 'Montserrat';
+}
+
+.basketball_list li a {
+    line-height: 45px;
+}
+
+.basketball_list li:nth-of-type(1) {
+    font-weight: bold;
+}
+
+
+.basketball_list a, .table a {
+    text-decoration: none;
+    color: ivory;
+}
+
+.basketball_list a:hover, .table a:hover {
+    color: #a88787;
+}
+
+
+
+.table td {
+    vertical-align: top;
+    font-family: 'Montserrat';
+} 
+
+
+
+
+.location {
+    width: 400px;
+    height: 200px;
+}
+
+
+/*BOTTOM FOOTER*/
+.bottom_footer {
+    margin: 1% calc(2% + 5vw);
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5px;
+    margin-bottom: 0;
+}
+
+.payment_method {
+    width: 300px;
+    position: relative;
+}
+
+.payment_notify {
+    padding-bottom: 5px;
+}
+
+.payment_logo img {
+    width: 100%;
+    float: right;
+}
+
+
+@media only screen and (max-width: 1200px) {
+
+/*MID FOOTER*/
+.mid_footer > a {
+    display: none;
+}
+
+/*BOTTOM FOOTER*/
+.bottom_footer {
+    display: block;
+    height: 150px;
+}
+
+.payment_method {
+    padding-top: 35px;
+}
+
+    
+}

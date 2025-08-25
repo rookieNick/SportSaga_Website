@@ -1,0 +1,80 @@
+body{
+    background-color: #000;
+}
+
+section{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-transform: capitalize;  
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3cm;
+    min-height: 100vh;
+    padding-bottom: 70px;
+    background-color: white;
+}
+
+.container form{
+    padding: 20px;
+    width: 60%;
+    border: 2px solid black;
+    background: white;
+}
+
+.container form .col .subTitle{
+    font-size: 20px;
+    color: #333;
+    padding-bottom: 5px;
+}
+
+.container form .col .info{
+    margin: 20px 0;
+}
+
+.container form .col .info span{
+    margin-bottom: 8px;
+    display: block;
+}
+
+.container form .col .info input{
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    font-size: 15px;
+    text-transform: none;
+}
+
+.container form .col .info input:focus{
+    border: 1px solid #8a7070;
+    background-color: rgb(241, 241, 241);
+}
+
+.container form .subButt, .canButt{
+    width: 100%;
+    padding: 12px;
+    font-size: 17px;
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+    margin-top: 5px;
+}
+
+.container form .subButt:hover, .canButt:hover{
+    width: 100%;
+    padding: 13px;
+    font-size: 17px;
+    border: none;
+    background-color: #a88787;
+    color: rgb(249, 241, 241);
+    margin-top: 5px;
+}
+
+

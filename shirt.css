@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@500&family=Oswald&display=swap');
+
+body {
+    background-image: url('bg7.jpg');
+    background-size: cover;
+}
+
+
+
+.top_section {
+    position: relative;
+    overflow: hidden;
+}
+
+iframe {
+    width: 100vw;
+    height: 100vh;
+}
+
+.slide {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+}
+
+button {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border: 1px solid grey;
+    margin-right: 5px;
+}
+
+#breathable {
+    background-color: #23C3E9;
+}
+
+
+
+
+
+
+/*mid section*/
+.mid_section {
+    font: 2rem sans-serif;
+    width: 80%;
+    margin: 0 auto;
+}
+
+
+
+.mid_section * {
+    font-family: 'Oswald';
+    text-decoration: none;
+    color: black;
+    list-style-type: none;
+}
+
+.mid_section h1 {
+    width: 340px;
+    letter-spacing: 0.20rem;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border-bottom: 5px solid red;
+}
+
+
+.categories a {
+    display: block;
+    width: 33.33%;
+    float: left;
+    text-align: center;
+    border-top: 1px solid grey;
+    border-bottom: 1px solid grey;
+    margin-bottom: 40px;
+    padding: 10px 0;
+    font-size: 2rem;
+
+    transition: all 1s ease;
+}
+
+.categories a:nth-of-type(2) {
+    border-left: 1px solid grey;
+    border-right: 1px solid grey;
+}
+
+
+.categories a:hover {
+    transition: all .5s ease;
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: scale(110%);
+}
+
+
+/*bottom section*/
+.bottom_section {
+    font: 2rem sans-serif;
+    margin: 0 auto;
+
+    /* background-image: url('bg9.jpg');
+    background-size: cover; */
+}
+
+
+
+.container {
+    /* background-color: rgb(206, 255, 210); */
+    width: 80%;
+    display: flex;
+    flex-flow: row wrap;
+    margin: 0 auto;
+}
+
+
+
+.product {
+    flex: 1 1 250px;
+    height: 500px;
+    margin: 0 20px;
+}
+
+
+
+/* easy to differentiate*/
+/* #product1 {
+    background-color: rgb(59, 104, 163);
+}
+
+#product2 {
+    background-color: rgb(72, 129, 202);
+}
+
+#product3 {
+    background-color: rgb(55, 80, 112);
+} */
+/*----------------------------------------*/
+
+
+
+.overview {
+    text-align: center;
+    font-size: 20px;
+}
+
+.overview h1, h2 {
+    font-family: 'Oswald';
+}
+
+.overview h1 {
+    font-size: 25px;
+    height: 80px;
+}
+
+.overview h2 {
+    font-size: 1.25rem;
+}
+
+div.product img {
+    display: block;
+    margin: 20px auto;
+    height: 300px;
+    border-radius: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+
+/*animation*/
+.product {
+    position: relative;
+    transition: all .5s ease;
+}
+
+
+.product:hover {
+    transform: translateY(-2%);
+    transition: all .5s ease;
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+#product1 img:hover, #product2 img:hover, #product3 img:hover {
+    filter: brightness(95%);
+}
+
+
+
+@media screen and (max-width:900px) {
+
+.top_section {
+    position: relative;
+    overflow: hidden;
+}
+
+iframe {
+    height: 1000px;
+}
+
+
+}

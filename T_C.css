@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@500&family=Oswald&display=swap');
+/*added*/
+section {
+    padding-top: 3.5cm;
+}
+
+
+body {
+    background-color: white;
+}
+header{background-color: grey;}
+
+
+/*quicky list*/
+.dropdown{
+    display: none;
+}
+
+section#left{
+    user-select: none;
+    user-select: none;
+    width: 20%;
+    float: left;
+    text-align: center;
+    margin-left: 30px;
+}
+
+section img{
+    width: 10px;
+    height: 10px;
+ }
+
+.quick-list.b {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    
+}
+
+
+
+.quick-list h4{
+    font-variant:small-caps;
+    background-color: rgb(201, 201, 201);
+    line-height: 30px;
+    font-size: 0.8em;
+    height: 30px;
+    text-align:center;
+    font:normal;
+    font-family: cursive;
+
+
+}
+
+.left h4:hover{
+    background-color: darkgrey;
+}
+
+
+.quick-list ul {
+    list-style-type: none;
+}
+
+.accordion-list{
+    display: block;
+    font-size: 15px;
+    font-family: "mukta";
+    line-height: 2em;
+    font-family: cursive;
+ 
+}
+
+
+.quick-list ul li a {
+    text-decoration: none;
+    color: black;
+
+}
+
+.quick-list ul li a:hover {
+    color: rgb(112, 172, 221);
+}
+
+
+/*text font*/
+h1{
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    color: black;
+    font-size: 2.2em;
+    text-align: center;
+    font: bolder;
+    text-shadow: -2px -2px 4px grey;
+}
+
+h3{font-size: 1.5em;}
+
+h6{font-family: 'Mukta';
+    font-size: 1em;}
+
+p{font-family: 'Mukta';}
+
+
+div.subtitle{
+    font-family: 'Mukta';
+    font-size:large ;
+    font: bolder;
+    
+}
+
+.text {
+    margin-left: 25%;
+}
+
+
+
+
+
+
+

@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@500&family=Oswald&display=swap');
+
+/*----------*/
+section {
+    position: relative;
+    top: calc(3cm - 20px);
+    margin-bottom: 3cm;
+}
+
+
+
+/*aside*/
+aside{
+    background-color: white;
+    font-family: mukta;
+    border: 1px solid grey;
+    border-radius: 15px;
+    float:left ;
+    width: 200px;
+    margin:20px 30px 20px 100px ;
+    padding: 20px;
+
+    /*---------*/
+    margin-top: 3cm;
+}
+#profile_pic{
+    margin-left:33.33%;
+    border: 2px solid rgba(73, 173, 255, 0.786);
+    border-radius: 50%;
+    border-collapse: separate;
+}
+.aside_list{
+    text-decoration: none;
+    color: black;
+}
+.aside_list:hover{
+    text-decoration: underline;
+    color:grey;
+}
+
+
+#icon{
+    margin-top: 9px;
+}
+
+
+
+
+/*section*/
+section{
+    padding: 1%;
+    width: 70%;
+    margin-left:20% ;
+
+}
+
+
+/*fieldset*/
+fieldset{
+    background-color: white;
+    border-radius: 15px;
+    width: 500px;
+    /* height: calc(700px *1.8); */
+}
+
+legend{
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 1px 5px;
+}
+
+/*form */
+form{
+    font-family:"mukta",Arial;
+    letter-spacing: 0.2px;
+    padding: 2em;
+    display: flex;
+    justify-content: center;
+    user-select: none;
+}
+
+form > div > div{
+    display: table-row;
+}
+
+form> div > div > input,form > div > div > label,form >div>div>select{
+    display: table-cell;
+    margin: 2px;
+}
+
+.radio > div{
+    display: table-cell;
+}
+
+
+
+input:focus,textarea:focus{
+    background-color:rgb(232, 240, 254); 
+}
+
+
+/*t&c,pri_poli*/
+.important{
+    text-decoration: underline;
+    font-size: 0.7em;
+    color: black;
+    font-family:mukta,Arial, Helvetica, sans-serif;
+}
+
+.important:hover{
+    color: grey;
+}
+
+/*save button*/
+#savebutton{
+    text-transform: uppercase;
+    color: whitesmoke;
+    height: 70px;
+    width:  400px;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: black;
+    border: 1px solid black;
+}
+#savebutton:hover{
+    background-color: darkgrey;
+}
+/*input text box*/
+.text-input{
+    padding: 14px 20px 14px 10px;
+    width: 400px;
+    font: 1em bolder ;
+    font-family: mukta;
+}
+
+

@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@500&family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* HEADER*/
+
+header {
+    background-color: rgba(231, 231, 231,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 2.5cm;
+    width: 100%;
+    position: fixed;
+
+    z-index: 1;
+
+    transition: all 1s ease;
+    transition-delay: 1s;
+}
+
+header:hover {
+    transition: all .5s ease;
+    background-color: rgba(231, 231, 231, 0.9);
+}
+
+.logo {
+    width: 33%;
+}
+
+.logo a {
+    text-decoration: none;
+    color: black;
+    font-family: Helvetica;
+    letter-spacing: 0.5rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    transition: all 1s ease;
+}
+
+.logo a:hover {
+    transition: all 1s ease;
+    letter-spacing: 0.85rem;
+}
+
+.logo img {
+    border-radius: 50%;
+}
+
+/* style the navigation bar*/
+
+.mid_nav {
+    width: 33.33%;
+    text-align: center;
+    position: relative;
+}
+
+.mid_nav > a {
+    color:rgb(0, 0, 0);
+    font-family: 'Mukta';
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.mid_nav img {
+    width: 15px;
+    height: 15px;
+}
+
+.product_list {
+    background: rgba(231, 231, 231,0.5);
+    width: 140px;
+    margin: 0 auto;
+    position: absolute;
+    top: 25px;
+    left: 36%;
+    transition: all .5s ease;
+    transition-delay: .5s;
+    height: 0;
+    border-radius: 10px;
+}
+
+.product_list a {
+    display: block;
+    width: 100%;
+    padding: 1px 0;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0);
+    transition: all 1s ease;
+    font-family: 'Mukta';
+}
+
+.mid_nav > a:hover + .product_list, .product_list:hover {
+    transition: all .5s ease;
+    height: 85px;
+}
+
+.mid_nav > a:hover + .product_list a, .product_list:hover a {
+    color: rgb(0, 0, 0);
+}
+
+    
+
+.product_list a:hover {
+    color: #a88787;
+    background-color: rgba(0, 0, 0, 0.9);
+    border-radius: 10px;
+    font-size: 20px;
+    transition: all .5s ease;
+}
+
+
+
+
+
+
+
+.right_nav {
+    width: 33.33%;
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/* .right_nav a[href="profile.html"] {
+    display: flex;
+    align-items: center;
+} */
+
+.right_nav a {
+    font-family: 'Mukta';
+    font-size: 18px;
+    text-decoration: none;
+    display: inline-block;
+    color: rgb(46, 46, 46);
+    padding: 0 10px;
+}
+
+.right_nav a:hover{
+    color: #a88787;
+}
+
+.right_nav a::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #9ba580;
+    display: block;
+    margin: 0 auto;
+    transition: 0.5s;
+}
+
+.right_nav a:hover::after {
+    width: 100%;
+}
+
+
+
+@media only screen and (max-width: 900px) {
+
+header {
+    display: block;
+    height: 12.5vh;
+
+}
+
+.logo {
+    display: block;
+    width: 100%;
+
+    padding-bottom: 1vh;
+}
+
+.logo img {
+    display: none;
+}
+
+.mid_nav {
+    display: none;
+}
+
+.right_nav {
+    width: 100%;
+    padding-top: 1vh;
+    border-top: 1px solid grey;
+}
+
+.right_nav a, .mid_nav a {
+    font-size: 1.5vw;
+}
+
+.logo a {
+    font-size: 2.5vw;
+}
+
+
+
+
+
+
+
+
+
+}
+
+
+
+

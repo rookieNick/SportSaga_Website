@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@500&family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+section {
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 2.5cm;
+    padding-bottom: 2.5cm;
+
+    font-family: 'Oswald';
+}
+
+section::after {
+    content: "";
+    clear: both;
+    display: block;
+}
+
+.shop_cart {
+    font-size: 3em;
+    font-weight: bold;
+    padding: 30px 0;
+}
+
+
+
+.deletebtn {
+    display: block;
+    position: absolute;
+    right: 0;
+    border: none;
+    background-color: white;
+}
+
+
+.left_section {
+    /* background-color: rgb(222, 210, 210); */
+    width: 65%;
+    float: left;
+}
+
+
+.title {
+    position: relative;
+    /* padding-top: 20px; */
+}
+
+.preview {
+    /* display: block; */
+    width: 200px;
+    height: 200px;
+    margin: 0 20px 20px 0;
+
+    float: left;
+}
+
+.unit_price {
+    width: 40%;
+    /* background-color: grey; */
+    float: left;
+}
+
+.subtotal {
+    width: 30%;
+    /* background: white; */
+    float: right;
+    text-align: right;
+}
+
+.title::after {
+    clear: both;
+    content: "";
+    display: block;
+}
+
+/* .title h2:nth-of-type(1) {
+    background-color: grey;
+}
+
+.title h2:nth-of-type(2) {
+    background-color: rgb(156, 115, 115);
+}
+
+.title h2:nth-of-type(3) {
+    background-color: rgb(94, 220, 161);
+}
+
+.title h2:nth-of-type(4) {
+    background-color: rgb(255, 0, 0);
+}
+
+.title h2:nth-of-type(5) {
+    background-color: rgb(75, 102, 223);
+} */
+
+
+
+
+
+
+
+
+.right_section {
+    background-color: rgb(182, 220, 255);
+    width: 30%;
+    float: right;
+    border: 1px solid grey;
+
+    position: sticky;
+    top: calc(2.5cm + 70px);
+    
+    padding: 30px;
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+}
+
+
+
+
+.transport_mode select {
+    width: 80%;
+    padding: 5px 0 5px 10px;
+    margin-bottom: 100px;
+    border-radius: 10px;
+    font-family: 'Oswald';
+    font-size: 1.25em;
+}
+
+
+
+
+
+
+.checkout button {
+    width: 100%;
+    height: 50px;
+    font-weight: bold;
+    font-family: 'Oswald';
+    font-size: 2em;
+    background-color: lightgreen;
+    border: 1px solid grey;
+}
+
+.checkout button:hover {
+    background-color: rgb(105, 243, 105);
+}
+
+.shop button {
+    width: 100%;
+    height: 50px;
+    font-weight: bold;
+    font-family: 'Oswald';
+    font-size: 2em;
+    background-color: rgb(144, 188, 238);
+    border: 1px solid grey;
+    margin-top: 20px;
+}
+
+.shop button:hover {
+    background-color: rgb(105, 165, 243);
+}
+
+
+
+
+@media screen and (max-width:1450px) {
+
+.left_section {
+    display: block;
+    width: 100%;
+}
+
+
+}
+
+@media screen and (max-width:1200px) {
+
+.right_section {
+    width: 350px;
+}
+
+/* .shop button {
+    height: 100px;
+} */
+
+
+}

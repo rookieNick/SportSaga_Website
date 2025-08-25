@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@500&family=Oswald&display=swap');
+
+
+/*section*/
+section{
+    user-select: none;
+    padding: 1%;
+    width: 50%;
+    margin-left:30% ;
+
+    /*-----------------*/
+    padding-top: 3cm;
+}
+
+
+/*fieldset*/
+fieldset{
+    border-radius: 15px;
+    width: 400px;
+    height:400px;
+}
+
+legend{
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 1px 5px;
+}
+
+/*form */
+form{
+    font-family:"mukta",Arial;
+    letter-spacing: 0.2px;
+    display: flex;
+    justify-content: center;
+}
+
+form > div >div{
+    display: table-row;
+}
+
+form> div > div input,form > div > div label{
+    display: table-cell;
+    margin: 2px;
+}
+
+input:focus,textarea:focus{
+    background-color:rgb(232, 240, 254); 
+}
+/*t&c,pri&poli*/
+.important{
+    text-decoration: underline;
+    font-size: 0.7em;
+    color: black;
+    font-family:mukta,Arial, Helvetica, sans-serif;
+}
+
+.important:hover{
+    color: grey;
+}
+/*submit*/
+#loginbutton{
+    display: block;
+    text-transform: uppercase;
+    color: whitesmoke;
+    width:  300px;
+    padding: 10px;
+    background-color: black;
+    border: 1px solid black;
+}
+#loginbutton:hover{
+    background-color: darkgrey;
+}
+
+/*create button*/
+.create{
+    display: block;
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+    color: black;
+    width:  300px;
+    margin-left: 2px;
+    padding: 5px;
+    border: 1px solid black;
+}
+.create:hover{
+   color: grey;
+}
+
+/*input text box*/
+.text-input{
+    padding: 14px 20px 14px 10px;
+    width: 300px;
+}
+
+#icon{
+    border: 2px solid black;
+    border-radius: 5px;
+}

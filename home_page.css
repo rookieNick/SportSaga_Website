@@ -1,0 +1,269 @@
+/*font family*/
+@import url('https://fonts.googleapis.com/css2?family=Oleo+Script+Swash+Caps&display=swap');
+
+body {
+    background-color: black;
+}
+
+.video {
+    position: relative;
+
+    width: 100%;
+}
+
+
+
+/*TOP SECTION*/
+
+.top_section {    
+    background-color: rgba(0, 0, 0, 0.6);
+    background-image: url('sport_wallpaper.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    
+    background-blend-mode: darken;
+
+    position: relative;
+}
+
+
+
+
+
+.center {
+    text-align: center;
+    padding: 10% 0;
+    color: ivory;
+}
+
+.motto {
+    font-family: 'Oleo Script Swash Caps', cursive;
+    font-weight: normal;
+    font-size: 60px;
+}
+
+.buy {
+    margin-top: 150px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.buy a {
+    color: ivory;
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 50px;
+
+    background-image: url('gif/blue_flame.gif');
+    background-position: center;
+}
+
+
+
+
+
+
+
+.quotes {
+    color: ivory;
+    font-style: italic;
+    background-color: rgba(0,0,0,0.4);
+    border-top-right-radius: 20px;
+    width: 25%;
+    font-size: 20px;
+    padding: 40px;
+    text-align: justify;
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    transition: all 3s ease;
+}
+
+#author {
+    float: right;
+}
+
+.quotes:hover {
+    width: 100%;
+
+    font-size: 3em;
+    transition: all 2s ease;
+}
+
+
+/*MID SECTION*/
+.mid_section {
+    background-color: rgb(30, 30, 30);
+}
+
+.mid_section > div {
+    color: ivory;
+    text-align: center;
+    font-family: 'Oleo Script Swash Caps', cursive;
+}
+
+.line1 {
+    width: 50%;
+    padding-top: 20px;
+    margin: 0 auto;
+    font-size: 40px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid rgba(255, 0, 0, 0.856);
+}
+
+.line2 {
+    font-size: 30px;
+    padding-bottom: 50px;
+}
+
+
+
+/*BOTTOM SECTION*/
+.bottom_section {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(57, 57, 57)
+}
+
+
+
+.products {
+    background-color: rgba(0, 0, 0, 0.4);
+    background-repeat: none;
+    background-blend-mode: darken;
+    background-size: cover;
+    width: 30%;
+}
+
+.products:hover {
+    background-blend-mode: lighten;
+}
+
+#shirt {
+    background-image: url(home_page_shirt.jpg);
+}
+
+#pants {
+    background-image: url(home_page_pants.jpg);
+}
+
+#shoes {
+    background-image: url(home_page_shoes.jpg);
+}
+
+.categories {
+    text-align: center;
+    padding: 50% 0;
+
+    display: block;
+    font-size: calc(40px + 1.5vw);
+    font-weight: bold;    
+    color: ivory;
+    font-family: sans-serif;
+    text-decoration: none;
+
+    /* background-color: rgba(128, 128, 128, 0.712); */
+}
+
+/* .categories a {
+    font-size: calc(40px + 1.5vw);    
+    color: ivory;
+    font-family: sans-serif;
+    text-decoration: none;
+} */
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 900px) {
+
+.video {
+    position: relative;
+    top: 0;
+
+    height: 100vh;
+    background-image: url('bg7.jpg');
+    background-size: cover;
+}
+
+/*TOP SECTION*/
+.top_section {    
+    background-position: right;
+}
+
+.quotes {
+    width: 35vw;
+}
+
+/*MID SECTION*/
+.mid_section {
+    background-color: rgb(30, 30, 30);
+}
+
+.motto {
+    font-size: 5vw;
+}
+
+.buy {
+    display: none;
+}
+
+.quotes {
+    width: 100%;
+    padding: 5vh;
+}
+
+.quotes * {
+    font-size: 2vw;
+}
+
+
+.line1 {
+    width: 80%;
+    font-size: 3vw;
+}
+
+.line2 {
+    width: 80%;
+    margin: 0 auto;
+    font-size: 3vw;
+}
+
+/*BOTTOM SECTION*/
+
+.bottom_section {
+    display: block;
+}
+
+
+
+.products {
+    width: 100%;
+    height: 100vh;
+    background-position: top;
+}
+
+.categories {
+    margin: 0;
+    padding: 35% 0;
+
+
+    font-size: 10vw;   
+}
+
+
+
+
+}
+
+
+

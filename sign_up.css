@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@500&family=Oswald&display=swap');
+/*section*/
+section{
+    padding: 1%;
+    width: 70%;
+    margin-left:20% ;
+
+    /*----------*/
+    padding-top: 3cm;
+}
+
+
+/*fieldset*/
+fieldset{
+    border-radius: 15px;
+    width: 700px;
+    height: calc(400px *1.2);
+}
+
+legend{
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 1px 5px;
+}
+
+/*form */
+form{
+    font-family:"mukta",Arial;
+    letter-spacing: 0.2px;
+    padding: 2em;
+    display: flex;
+    justify-content: center;
+    user-select: none;
+}
+
+form > div > div{
+    display: table-row;
+}
+
+form> div > div > input,form > div > div > label{
+    display: table-cell;
+    margin: 2px;
+}
+
+.radio > div{
+    display: table-cell;
+}
+
+
+
+input:focus,textarea:focus{
+    background-color:rgb(232, 240, 254); 
+}
+
+
+/*t&c,pri_poli*/
+.important{
+    text-decoration: underline;
+    font-size: 0.7em;
+    color: black;
+    font-family:mukta,Arial, Helvetica, sans-serif;
+}
+
+.important:hover{
+    color: grey;
+}
+
+/*signup button*/
+#signupbutton{
+    display: block;
+    text-transform: uppercase;
+    color: whitesmoke;
+    width:  200px;
+    padding: 10px;
+    background-color: black;
+    border: 1px solid black;
+}
+#signupbutton:hover{
+    background-color: darkgrey;
+}
+/*input text box*/
+.text-input{
+    padding: 14px 20px 14px 10px;
+    width: 300px;
+}

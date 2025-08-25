@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Profile</title>
+        <link rel="stylesheet" href="top_nav.css"/>
+        <link rel="stylesheet" href="profile.css"/>
+        <link rel="stylesheet" href="footer.css">
+        <script src="profile.js" type="text/javascript"></script>
+        <script src="cart.js" type="text/javascript"></script>
+        <script src="logout.js" type="text/javascript"></script>
+        <script src="login.js" type="text/javascript"></script>
+    </head>
+    <body style="background-color: rgb(250, 249, 248);" onload="loadProfile();showLogout()">
+        <header>
+            <div class="logo"><h1><a href="home_page.html">SPORTSAGA<img src="logo.gif"></a></h1></div>
+
+            <div class="mid_nav">
+            <a href="home_page.html#bottom_section">Products <img src="arrow_down_icon.png"/></a>
+            <div class="product_list">
+                <a href="shirt.html">Shirts</a>
+                <a href="pants.html">Pants</a>
+                <a href="shoes.html">Shoes</a>
+            </div>
+        </div>
+            
+            <nav class="right_nav">
+                <a href="about_us.html">About Us</a>
+                <a href="cart.html">Cart</a>
+                <a href="login.html">Login</a>
+                <a href="profile.html">Profile <img src="profile.png" width="18px" height="18px"/></a>
+            </nav>
+        </header>
+
+        <aside>
+            <table>
+                <thead>
+                    <tr>
+                        <td colspan="2">
+                            <img src="snoopee_profile_pic.jpg" id="profile_pic" height="100px" width="100px"/>
+                        </td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="myorder_icon.jpg" id="icon" height="17px" width="17px"></td>
+                        <td><a href="cart.html" class="aside_list">My order</a></td>
+                    </tr>
+                    <tr>
+                        <td><img src="settings_icon.jpg" id="icon" height="17px" width="17px"></td>
+                        <td><a href="profile.html" class="aside_list">Profile settings</a></td>
+                    </tr>
+                    <tr>
+                        <td><img src="contact_us.jpg" id="icon" height="17px" width="17px"></td>
+                        <td><a href="contact_us.html" class="aside_list"> Contact us</a></td>
+                    </tr>
+                    <tr>
+                        <td><img src="signout_icon.png" id="icon" height="17px" width="17px"></td>
+                        <td><a href="login.html" class="aside_list" onclick="logout()">Sign out</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </aside>
+        <section>
+            <fieldset>
+                <legend> Profile</legend>
+                <div class="upper">
+                    <h2 style="float: left;">PROFILE SETTINGS</h2>
+                    <p style="text-align: right;color:rgb(7, 126, 124) ;padding-right: 0.6em;"> Required </p>
+                    <p style="text-align: right;color:rgb(7, 126, 124)">*</p>
+                    <p>You may change your profile here</p>
+                </div>
+                <form>
+                    <div>
+                        <div>
+                            <label for="email">EMAIL ADDRESS :</label>
+                        </div>
+                        <div>
+                            <input class="text-input" type="email" name="email" id="email" required/>
+                        </div>
+                        <div>
+                            <label for="firstname">NAME :</label>
+                        </div>
+                        <div>  
+                            <input  class="text-input"type="text" name="name" id="name" required/>
+                        </div>
+                        <div>
+                            <label for="address1">ADDRESS 1 :</label>
+                        </div>
+                        <div>
+                            <input class="text-input" type="text" name="address1" id="address1" required/>
+                        </div>
+                        <div>
+                            <label for="address2">ADDRESS 2 :</label>
+                        </div>
+                        <div>
+                            <input class="text-input" type="text" name="address2" id="address2" required/>
+                        </div>
+                        <div>
+                            <label for="city">CITY :</label>
+                        </div>
+                        <div>
+                            <input class="text-input" type="text" name="city" id="city" required/>
+                        </div>
+                        <div>
+                            <label for="state">STATE :</label>
+                        </div>
+                        <div>
+                            <select class="text-input" id="state" name="state" required>
+                                <option disabled value="please select a state">Please select a State</option>
+                                <option value="penang">Penang</option>
+                                <option value="perak">Perak</option>
+                                <option value="perlis">Perlis</option>
+                                <option value="pahang">Pahang</option>
+                                <option value="kedah">Kedah</option>
+                                <option value="kelantan">Kelantan</option>
+                                <option value="terrenganu">Terrenganu</option>
+                                <option value="johor">Johor</option>
+                                <option value="melaka">Melaka</option>
+                                <option value="negerisembilan">Negeri Sembilan</option>
+                                <option value="selangor">Selangor</option>
+                                <option value="labuan">Labuan</option>
+                                <option value="sarawak">Sarawak</option>
+                                <option value="sabah">Sabah</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="postalcode">POSTAL CODE :</label>
+                        </div>
+                        <div>
+                            <input class="text-input" type="text" name="postalcode" id="postalcode" required />
+                        </div>
+                        <div>
+                            <label for="phone">PHONE :</label>
+                        </div>
+                        <div>
+                            <input class="text-input" type="tel" name="phone" id="phone" required/>
+                        </div>
+                        <div>
+                            GENDER :
+                        </div>
+                        <div>
+                            <select class="text-input" required id="gender">
+                                <option disabled value="please select a gender" >Please select a gender</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="prefernottosay">Prefer not to say</option>
+                            </select>
+                        </div>
+                        <div id="save">
+                            <input class="text-input" type="submit" value="save changes" id="savebutton" onclick="saveChanges()" >
+                        </div>
+                    </div>
+                </form>
+
+
+
+
+            </fieldset>
+        </section>
+
+
+
+
+        <footer>
+            <div class="top_footer">
+                <div class="nation">
+                    <img src="malaysia_flag.png"/>
+                    <div class="container_malaysia">
+                        <p class="malaysia">Malaysia | EN</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mid_footer">
+                <ul class="basketball_list">
+                    <li>CUSTOMER SERVICE</li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="privacy_policy.html">Privacy Policy</a></li>
+                    <li><a href="T_C.html">Terms & Conditions</a></li>
+                    <li><a href="contact_us.html">Contact Us</a></li>
+                </ul>
+                
+                <table class="table">
+                    <tr>
+                        <td>Address</td>
+                        <td>:</td>
+                        <td>
+                            <i>Lot 5.103.00 - 5.105.00 & P5.101.00,</br>
+                                Pavilion Kuala Lumpur,</br>
+                                No. 166, Jalan Bukit Bintang</br>
+                                55100
+                            </i>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Mail</td>
+                        <td>:</td>
+                        <td><a href="mailto:abc123@gmail.com"><i>abc123@gmail.com</i></a></td>
+                    </tr>
+                    <tr>
+                        <td>Telephone</td>
+                        <td>:</td>
+                        <td><a href="tel:+60123456789">(+60) 12-3456789</a></td>
+                    </tr>
+                </table>
+                    
+                <img class="location" src="location.png"/>
+            </div>
+                
+            <div class="bottom_footer">
+                <div class="copyright">Copyright &copy; 2022 Sportsaga All rights reserved</div>
+                <div class="payment_method">
+                    <div class="payment_notify">
+                        <p>We accept the following payment methods:</p>
+                    </div>
+                    <div class="payment_logo">
+                        <img src="payment_methods.png"/>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

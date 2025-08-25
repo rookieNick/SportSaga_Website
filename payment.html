@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <link href="top_nav.css" rel="stylesheet" />
+    <link href="footer.css" rel="stylesheet" />
+    <link href="payment.css" rel="stylesheet" />
+    <script type="text/javascript" src="payment.js"></script>
+    <script src="logout.js" type="text/javascript"></script>
+</head>
+<body onload="showLogout()">
+    <header>
+        <div class="logo"><h1><a href="home_page.html">SPORTSAGA<img src="logo.gif"></a></h1></div>
+
+        <div class="mid_nav">
+            <a href="home_page.html#bottom_section">Products <img src="arrow_down_icon.png"/></a>
+            <div class="product_list">
+                <a href="shirt.html">Shirts</a>
+                <a href="pants.html">Pants</a>
+                <a href="shoes.html">Shoes</a>
+            </div>
+        </div>
+        
+        <nav class="right_nav">
+            <a href="about_us.html">About Us</a>
+            <a href="cart.html">Cart</a>
+            <a href="login.html">Login</a>
+            <a href="profile.html">Profile <img src="profile.png" width="18px" height="18px"/></a>
+        </nav>
+    </header>
+
+    <section>
+    <div class="container">
+        <form action="home_page.html">
+                <div class="col">
+                    <h2 class="title">payment</h2>
+
+                    <div class="info">
+                        <span>cards accepted :</span>
+                        <img src="payment_methods.png" alt="cardAccepted"/>
+                    </div>
+
+                    <div class="info">
+                        <span>name on card :</span>
+                        <input type="text" name="custName" id="custName" placeholder="XXXX XXXX XXXX" required>
+                    </div>
+
+                    <div class="info">
+                        <span>card number :</span>
+                        <input type="text" name="cardNum" id="cardNum" placeholder="XXXX XXXX XXXX XXXX" minlength="16" maxlength="16" required>
+                    </div>
+
+                    <div class="info">
+                        <span>exp date :</span>
+                        <input type="text" name="expDate" id="expDate" placeholder="MM/YY" minlength="5" maxlength="5" required>
+                    </div>
+
+                    <div class="info">
+                        <span> CVV number :</span>
+                        <input type="text" name="ccv" id="ccv" placeholder="123" minlength="3" maxlength="3" required>
+                    </div>
+
+                </div>
+
+                <input type="submit" onclick="return caution()" value="CONFIRM" class="subButt">
+                <input type="button" onclick="window.location.href='cart.html'" value="BACK" class="canButt">
+
+        </form>
+    </div>
+    </section>
+
+    <footer>
+        <div class="top_footer">
+            <div class="nation">
+                <img src="malaysia_flag.png"/>
+                <div class="container_malaysia">
+                   <p class="malaysia">Malaysia | EN</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mid_footer">
+            <ul class="basketball_list">
+                <li>CUSTOMER SERVICE</li>  
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="privacy_policy.html">Privacy Policy</a></li>
+                <li><a href="T_C.html">Terms & Conditions</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+
+            <table class="table">
+                <tr>
+                    <td>Address</td>
+                    <td>:</td>
+                    <td>
+                        <i>Lot 5.103.00 - 5.105.00 & P5.101.00,</br>
+                        Pavilion Kuala Lumpur,</br>
+                        No. 166, Jalan Bukit Bintang</br>
+                        55100</i>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Mail</td>
+                    <td>:</td>
+                    <td><a href="mailto:abc123@gmail.com"><i>abc123@gmail.com</i></a></td>
+                </tr>
+                <tr>
+                    <td>Telephone</td>
+                    <td>:</td>
+                    <td><a href="tel:+60123456789">(+60) 12-3456789</a></td>
+                </tr>
+            </table>
+
+            <a style="overflow: hidden;" href="https://www.google.com/maps/place/Pavilion+Kuala+Lumpur/@3.1488558,101.7110606,17z/data=!3m2!4b1!5s0x31cc362c627d7f09:0xf28ee07c85efb9c0!4m5!3m4!1s0x31cc362c8935509b:0xed966c50b0a79fb4!8m2!3d3.1488558!4d101.7132547" target="_blank"><img class="location" src="location.png"/></a>
+        </div>
+
+        <div class="bottom_footer">
+            <div class="copyright">Copyright &copy; 2022 Sportsaga All rights reserved</div>
+            <div class="payment_method">
+                <div class="payment_notify">
+                    <p>We accept the following payment methods:</p>
+                </div>
+                <div class="payment_logo">
+                    <img src="payment_methods.png"/>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

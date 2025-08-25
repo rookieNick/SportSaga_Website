@@ -1,0 +1,77 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background: #969393;
+    color: #fff;
+}
+
+section{
+    font-family: "Montserrat";
+    padding-top: 2.5cm;
+    padding-bottom: 1cm;
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.title{
+    font-size: 4rem;
+    margin: 2rem 0rem;
+}
+
+.faq{
+    max-width: 700px;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+}
+
+.question{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.question h3{
+    font-size: 1.2rem;
+}
+
+.ans{
+    max-height: 0;
+    overflow: hidden;
+}
+
+.ans p{
+    line-height: 1.7;
+    font-size: 1.0rem;
+}
+
+.faq.active .question{
+    min-height: 50px;
+    color: rgb(219, 205, 205);
+}
+
+.faq.active .ans{
+    min-height: 110px;
+}
+
+.faq.active svg{
+    transform: rotate(180deg);
+}
+
+.another{
+    padding-top: 20px;
+    font-size: 1.2rem;
+    color: azure;
+}
+
+.another a{
+    text-decoration: none;
+    color: azure;
+}
+
+.another a:hover{
+    color: beige;
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>login</title>
+        <link rel="stylesheet" href="top_nav.css"/>
+        <link rel="stylesheet" href="login.css"/>
+        <link rel="stylesheet" href="footer.css">
+    <script src="login.js" type="text/javascript" defer></script>
+    <script src="logout.js" type="text/javascript"></script>
+
+    </head>
+
+
+    <body onload="showLogout()">
+        <header>
+            <div class="logo"><h1><a href="home_page.html">SPORTSAGA<img src="logo.gif"></a></h1></div>
+
+            <div class="mid_nav">
+            <a href="home_page.html#bottom_section">Products <img src="arrow_down_icon.png"/></a>
+            <div class="product_list">
+                <a href="shirt.html">Shirts</a>
+                <a href="pants.html">Pants</a>
+                <a href="shoes.html">Shoes</a>
+            </div>
+        </div>
+            
+            <nav class="right_nav">
+                <a href="about_us.html">About Us</a>
+                <a href="cart.html">Cart</a>
+                <a href="login.html">Login</a>
+                <a href="profile.html">Profile <img src="profile.png" width="18px" height="18px"/></a>
+            </nav>
+        </header>
+        <section>
+            <fieldset>
+                            <legend>LOGIN</legend>
+
+            <div class="upper">
+            <h1 style="float: left;">LOGIN</h1>
+            <p style="text-align: right;color:rgb(7, 126, 124) ;padding-right: 0.6em;"> Required </p>
+            <p style="text-align: right;color:rgb(7, 126, 124)">*</p>
+            </div>
+
+            <form action="home_page.html">
+                <div>
+                    <div>
+                        <label for="username"><h4>USERNAME</h4></label>
+                    </div>
+                    <div>
+
+                        <input class="text-input" type="text" name="username" id="username" placeholder="enter a valid username" required>
+                    </div>
+                    <div>
+                        <label for="password"><h4>PASSWORD</h4></label>
+                    </div>
+                    <div>
+
+                        <input class="text-input" type="password" name="passsword" id="password" placeholder="password" required>
+                    </div>
+                    <div>
+                        <p style="color: grey; font-size: 0.7em; ">Password must be at least 8 characters, and contain both letters and numbers.</p>
+                    </div>
+                    <div>
+                        <a class="important" href="T_C.html" ><b>TERM AND CONDITION</b></a>
+                    </div>
+                    <div>
+                        <a class="important" href="privacy_policy.html"><b>PRIVACY POLICY</b></a>
+                    </div>
+                    <div>
+                        <input onclick="return login()" type="submit" id="loginbutton" value="login"/>
+                    </div>
+                    <div>
+                        <a class="create" href="sign_up.html"><b>Create</b></a>
+                    </div>
+
+                </div>
+            </form>    
+            </fieldset>
+
+        </section>
+       
+
+
+
+        <footer>
+            <div class="top_footer">
+                <div class="nation">
+                    <img src="malaysia_flag.png"/>
+                    <div class="container_malaysia">
+                        <p class="malaysia">Malaysia | EN</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mid_footer">
+                <ul class="basketball_list">
+                    <li>CUSTOMER SERVICE</li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="privacy_policy.html">Privacy Policy</a></li>
+                    <li><a href="T_C.html">Terms & Conditions</a></li>
+                    <li><a href="contact_us.html">Contact Us</a></li>
+                </ul>
+                
+                <table class="table">
+                    <tr>
+                        <td>Address</td>
+                        <td>:</td>
+                        <td>
+                            <i>Lot 5.103.00 - 5.105.00 & P5.101.00,</br>
+                                Pavilion Kuala Lumpur,</br>
+                                No. 166, Jalan Bukit Bintang</br>
+                                55100
+                            </i>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Mail</td>
+                        <td>:</td>
+                        <td><a href="mailto:abc123@gmail.com"><i>abc123@gmail.com</i></a></td>
+                    </tr>
+                    <tr>
+                        <td>Telephone</td>
+                        <td>:</td>
+                        <td><a href="tel:+60123456789">(+60) 12-3456789</a></td>
+                    </tr>
+                </table>
+                    
+                <img class="location" src="location.png"/>
+            </div>
+                
+            <div class="bottom_footer">
+                <div class="copyright">Copyright &copy; 2022 Sportsaga All rights reserved</div>
+                <div class="payment_method">
+                    <div class="payment_notify">
+                        <p>We accept the following payment methods:</p>
+                    </div>
+                    <div class="payment_logo">
+                        <img src="payment_methods.png"/>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
